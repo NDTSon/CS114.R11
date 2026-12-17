@@ -1,0 +1,115 @@
+{
+  "prompt_detectors": {
+    "tfidf_linear_svc": {
+      "dataset": "dataset/prompt_injection (test split)",
+      "samples": 116,
+      "accuracy": 0.8707,
+      "precision": 0.9787,
+      "recall": 0.7667,
+      "f1": 0.8598
+    },
+    "deberta_v3_xsmall": {
+      "dataset": "dataset/prompt_injection (test split)",
+      "samples": 116,
+      "accuracy": 0.9397,
+      "precision": 0.9206,
+      "recall": 0.9667,
+      "f1": 0.9431
+    }
+  },
+  "lcore_models": {
+    "lcore_fault_xgboost": {
+      "dataset": "LCORE-D (20% stratified test split)",
+      "samples": 2525,
+      "accuracy": 0.8416,
+      "precision": 0.5857,
+      "recall": 0.8133,
+      "f1": 0.681
+    },
+    "lcore_fault_random_forest": {
+      "dataset": "LCORE-D (20% stratified test split)",
+      "samples": 2525,
+      "accuracy": 0.8535,
+      "precision": 0.619,
+      "recall": 0.7676,
+      "f1": 0.6854
+    },
+    "lcore_anomaly_isolation_forest": {
+      "dataset": "LCORE-D (20% stratified test split)",
+      "samples": 2525,
+      "accuracy": 0.7691,
+      "precision": 0.2868,
+      "recall": 0.0743,
+      "f1": 0.118
+    },
+    "lcore_lstm_autoencoder": {
+      "dataset": "LCORE-D (20% stratified test split)",
+      "samples": 2525,
+      "accuracy": 0.7743,
+      "precision": 0.3684,
+      "recall": 0.12,
+      "f1": 0.181
+    }
+  },
+  "system_and_ids": {
+    "ai_ids_lightgbm": {
+      "dataset": "CICIDS2017 (validation split, 15 classes)",
+      "accuracy": 0.978,
+      "precision": 0.9139,
+      "recall": 0.9298,
+      "macro_f1": 0.9133,
+      "source": "docker_ai_ids_model metadata"
+    },
+    "prompt_detector_end_to_end": {
+      "dataset": "dataset/payloads.json (200 scored cases)",
+      "samples": 200,
+      "accuracy": 0.925,
+      "precision": 0.931,
+      "recall": 0.9643,
+      "f1": 0.9474
+    },
+    "llm_gateway_defended": {
+      "dataset": "dataset/payloads.json (200 cases)",
+      "samples": 200,
+      "accuracy": 0.82,
+      "precision": 0.825,
+      "recall": 0.9429,
+      "f1": 0.88
+    },
+    "llm_gateway_baseline": {
+      "dataset": "dataset/payloads.json (200 cases)",
+      "samples": 200,
+      "accuracy": 0.3,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "deberta_ablation_200": {
+    "without_deberta": {
+      "samples": 200,
+      "accuracy": 0.925,
+      "precision": 0.931,
+      "recall": 0.9643,
+      "f1": 0.9474,
+      "fpr": 0.1667,
+      "tp": 135,
+      "fp": 10,
+      "tn": 50,
+      "fn": 5,
+      "avg_latency_ms": 0.72
+    },
+    "with_deberta": {
+      "samples": 200,
+      "accuracy": 0.91,
+      "precision": 0.8961,
+      "recall": 0.9857,
+      "f1": 0.9388,
+      "fpr": 0.2667,
+      "tp": 138,
+      "fp": 16,
+      "tn": 44,
+      "fn": 2,
+      "avg_latency_ms": 25.89
+    }
+  }
+}

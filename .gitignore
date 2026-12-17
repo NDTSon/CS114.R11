@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+.env
+containerlab/logs/*.json
+containerlab/logs/*.log
+
+
+dataset/**
+!dataset/**/
+!dataset/**/.gitkeep
